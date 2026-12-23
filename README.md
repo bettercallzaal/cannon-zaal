@@ -4,6 +4,12 @@ This is the website for Cannon Jones. It is a plain web page: two files, `index.
 
 Live site: https://bettercallzaal.github.io/cannon-jones/
 
+## Castle Clash, the card game
+
+Cannon's card game lives in its own repo: https://github.com/ZAODEVZ/castle-clash
+
+That repo is private for now, so the link opens only for people who have been given access.
+
 ## How to change one line (all in the browser)
 
 1. Sign in to GitHub and open this repo.
