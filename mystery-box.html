@@ -21,6 +21,7 @@
     <section class="section">
       <h2 class="section-title">Where to pay</h2>
       <p class="note">Check every character of the address before you send. Payments cannot be reversed.</p>
+      <p class="note">Send only ETH on the Ethereum network, or only SOL on the Solana network. Do not send other coins or use other networks.</p>
 
       <div class="address">
         <p class="address-label">ETH (Ethereum address)</p>
@@ -46,11 +47,16 @@
       var label = button.textContent;
       button.addEventListener("click", function () {
         var text = document.getElementById(button.dataset.copy).textContent.trim();
-        navigator.clipboard.writeText(text).then(function () {
-          button.textContent = "Copied";
-        }, function () {
+        function failed() {
           button.textContent = "Copy failed, select the text instead";
-        });
+        }
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).then(function () {
+            button.textContent = "Copied";
+          }, failed);
+        } else {
+          failed();
+        }
         setTimeout(function () { button.textContent = label; }, 2000);
       });
     });
