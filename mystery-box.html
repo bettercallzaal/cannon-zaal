@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cannon Mystery Box</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <p class="links"><a href="index.html">Back to Cannon Jones</a></p>
+    <h1 class="name">Cannon Mystery Box</h1>
+    <p class="bio">A 1:1 card made by Cannon Jones just for you, and more.</p>
+
+    <section class="section">
+      <h2 class="section-title">Price</h2>
+      <p class="price">$100</p>
+      <p>Payment: ETH or SOL</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Where to pay</h2>
+      <p class="note">Check every character of the address before you send. Payments cannot be reversed.</p>
+      <p class="note">Send only ETH on the Ethereum network, or only SOL on the Solana network. Do not send other coins or use other networks.</p>
+
+      <div class="address">
+        <p class="address-label">ETH (Ethereum address)</p>
+        <code class="address-value" id="eth-address">0x316c6d65208EFc20E5F66F9aC58D0b21EF78F4fC</code>
+        <button type="button" class="copy-button" data-copy="eth-address">Copy ETH address</button>
+      </div>
+
+      <div class="address">
+        <p class="address-label">SOL (Solana address)</p>
+        <code class="address-value" id="sol-address">D3FVLnnzTZnff7xdsfdpNmeALhNnDa3hhmJaaXHjWePD</code>
+        <button type="button" class="copy-button" data-copy="sol-address">Copy SOL address</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">After you pay</h2>
+      <p>Send Cannon your order details on Farcaster: what you paid, which address you paid from, and anything he should know for your card.</p>
+      <p class="links"><a href="https://farcaster.xyz/cannonjones973">Message @cannonjones973 on Farcaster</a></p>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll(".copy-button").forEach(function (button) {
+      var label = button.textContent;
+      button.addEventListener("click", function () {
+        var text = document.getElementById(button.dataset.copy).textContent.trim();
+        function failed() {
+          button.textContent = "Copy failed, select the text instead";
+        }
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).then(function () {
+            button.textContent = "Copied";
+          }, failed);
+        } else {
+          failed();
+        }
+        setTimeout(function () { button.textContent = label; }, 2000);
+      });
+    });
+  </script>
+</body>
+</html>

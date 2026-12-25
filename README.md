@@ -1,8 +1,8 @@
-# cannon-jones
+# cannon-zaal
 
-This is the website for Cannon Jones. It is a plain web page: two files, `index.html` (the words) and `style.css` (the look). There is nothing to install and nothing to build. GitHub Pages turns these files into a live site for free.
+This is the website for Cannon Jones. It is plain web pages: `index.html` (the main page), `mystery-box.html` (the Cannon Mystery Box page) and `style.css` (the look). There is nothing to install and nothing to build. GitHub Pages turns these files into a live site for free.
 
-Live site: https://bettercallzaal.github.io/cannon-jones/
+Live site: https://bettercallzaal.github.io/cannon-zaal/
 
 ## Castle Clash, the card game
 
@@ -22,7 +22,7 @@ That repo is private for now, so the link opens only for people who have been gi
 
 ## Seeing your change live
 
-1. Open https://bettercallzaal.github.io/cannon-jones/
+1. Open https://bettercallzaal.github.io/cannon-zaal/
 2. It takes a minute or two to update after each commit. Refresh the page.
 3. To watch progress, open the "Actions" tab in the repo: a green check means the site is updated.
 
